@@ -1,0 +1,39 @@
+h1 {
+  color: red;
+}
+
+p {
+  color: blue;
+}
+
+.box {
+  background-color: gray;
+  padding: 15px;
+}
+
+#main {
+  color: green;
+}
+
+.shared-class {
+  font-weight: bold;
+  margin-top: 10px;
+  border-bottom: 1px solid #000;
+}
+
+#unique-item {
+  font-style: italic;
+  background-color: yellow;
+}
+
+.color-hex {
+  color: #e74c3c;
+}
+
+.color-rgb {
+  color: rgb(41, 128, 185);
+}
+
+.color-rgba {
+  color: rgba(39, 174, 96, 0.4);
+}
